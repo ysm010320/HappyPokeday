@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0, viewport-fit=cover">
+  <title>Happypoketday 3D Scene</title>
+  <link rel="stylesheet" href="./style.css">
+  
+  <!-- GSAP 3 Animation Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <!-- Import map for modern ESM module resolution of Three.js -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="webgl"></canvas>
+
+  <!-- Pokeball Counter UI Overlay -->
+  <div id="pokeball-ui" class="pokeball-ui">
+    <img src="./img/unused_pokeball.png?v=2" alt="Pokeball 1" class="pokeball-icon">
+    <img src="./img/unused_pokeball.png?v=2" alt="Pokeball 2" class="pokeball-icon">
+    <img src="./img/unused_pokeball.png?v=2" alt="Pokeball 3" class="pokeball-icon">
+    <img src="./img/unused_pokeball.png?v=2" alt="Pokeball 4" class="pokeball-icon">
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

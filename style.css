@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #e6e6e6;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+#webgl {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  outline: none;
+  touch-action: none;
+}
+
+/* Pokeball Battle-Style Capsule UI Overlay */
+.pokeball-ui {
+  position: fixed;
+  left: 40px;
+  bottom: 30vh;
+  transform: none !important;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 6px 12px;
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+  z-index: 10;
+  pointer-events: none;
+}
+
+.pokeball-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
+  transition: transform 0.2s ease;
+}
+
+/* Responsive adjustments for mobile screens */
+@media (max-width: 768px) {
+  .pokeball-ui {
+    left: 20px;
+    bottom: 30vh;
+    transform: none !important;
+    padding: 4px 8px;
+    gap: 5px;
+    border-radius: 16px;
+  }
+
+  .pokeball-icon {
+    width: 20px;
+    height: 20px;
+  }
+}
