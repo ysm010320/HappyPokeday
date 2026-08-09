@@ -1,11 +1,22 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0, viewport-fit=cover">
-  <title>Happypoketday 3D Scene</title>
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0, viewport-fit=cover">
+
+  <!-- 브라우저 탭 제목 -->
+  <title>해피 포켓몬 데이! 🎉</title>
+
+  <!-- Open Graph (카카오톡, 페이스북 등 공유 미리보기 설정) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="해피 포켓몬 데이! 🎉">
+  <meta property="og:description" content="화면을 스와이프해서 몬스터볼을 던져보세요! 🎁">
+  <meta property="og:url" content="https://happy-pokeday.vercel.app">
   <link rel="stylesheet" href="./style.css">
-  
+
+
   <!-- GSAP 3 Animation Library -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 
@@ -19,6 +30,7 @@
     }
   </script>
 </head>
+
 <body>
   <canvas id="webgl"></canvas>
 
@@ -32,4 +44,5 @@
 
   <script type="module" src="./main.js"></script>
 </body>
+
 </html>
